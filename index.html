@@ -325,7 +325,10 @@
             .card { padding: 1rem; }
             .chart-grid { grid-template-columns: 1fr; }
         }
-    </style>
+    @media screen and (max-width: 900px) {
+  #repoTable { display: block; max-width: 100%; overflow-x: auto; }
+}
+</style>
 </head>
 <body>
     <header>
