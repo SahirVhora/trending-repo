@@ -18,8 +18,8 @@ import pathlib
 import re
 import shutil
 import sys
-import requests
-from requests.exceptions import HTTPError as RequestsHTTPError, RequestException
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 
 def fetch_trending(since: str = "daily", language: str = "") -> list[dict]:
@@ -42,14 +42,12 @@ def fetch_trending(since: str = "daily", language: str = "") -> list[dict]:
     }
 
     try:
-        response = requests.get(url, headers=headers, timeout=15, allow_redirects=True)
-        response.raise_for_status()
-        html = response.text
-    except RequestsHTTPError as e:
-        status = e.response.status_code if e.response is not None else '?'
-        print(f"HTTP error {status}: {e}", file=sys.stderr)
+        with urlopen(Request(url, headers=headers), timeout=15) as response:
+            html = response.read().decode("utf-8")
+    except HTTPError as e:
+        print(f"HTTP error {e.code}: {e}", file=sys.stderr)
         sys.exit(1)
-    except RequestException as e:
+    except (URLError, TimeoutError) as e:
         print(f"URL error: {e}", file=sys.stderr)
         sys.exit(1)
 

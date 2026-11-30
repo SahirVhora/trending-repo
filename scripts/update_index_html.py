@@ -45,7 +45,7 @@ def format_repos_js(repos: list[dict]) -> str:
     """Format a list of repos as a JavaScript array literal."""
     lines = ["    var DEFAULT_REPOS = ["]
     for r in repos:
-        entry = json.dumps(r, ensure_ascii=False)
+        entry = json.dumps(r, ensure_ascii=False).replace("<", r"\u003c")
         lines.append("      " + entry + ",")
     lines.append("    ];")
     return "\n".join(lines)
@@ -130,11 +130,11 @@ def main() -> int:
         repos = fetch_json()
     except Exception as e:
         print(f"Fetch failed, skipping update: {e}", file=sys.stderr)
-        return 0  # Don't fail CI; just skip
+        return 1
 
     if not repos:
-        print("No repos fetched, skipping update.")
-        return 0
+        print("No repositories returned by GitHub Trending.", file=sys.stderr)
+        return 1
 
     # Sanitize all string fields to strip em dashes / en dashes
     for r in repos:
@@ -153,7 +153,8 @@ def main() -> int:
     try:
         save_snapshot(repos)
     except Exception as e:
-        print(f"Snapshot save failed (non-fatal): {e}", file=sys.stderr)
+        print(f"Snapshot save failed: {e}", file=sys.stderr)
+        return 1
 
     return 0
 
