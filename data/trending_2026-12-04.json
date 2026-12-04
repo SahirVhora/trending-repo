@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-04T14:10:17.349025+00:00",
+    "fetched_at": "2026-12-04T22:16:25.430189+00:00",
     "since": "daily",
     "language": "all",
     "count": 10
@@ -11,7 +11,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_today": "743",
-      "total_stars": "339,060",
+      "total_stars": "339,464",
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -19,7 +19,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "stars_today": "47",
-      "total_stars": "90,897",
+      "total_stars": "91,000",
       "url": "https://github.com/bitcoin/bitcoin"
     },
     {
@@ -27,7 +27,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "stars_today": "222",
-      "total_stars": "16,809",
+      "total_stars": "17,125",
       "url": "https://github.com/thesysdev/openui"
     },
     {
@@ -35,7 +35,7 @@
       "description": "",
       "language": "Python",
       "stars_today": "291",
-      "total_stars": "20,216",
+      "total_stars": "20,374",
       "url": "https://github.com/andrewyng/openworker"
     },
     {
@@ -43,7 +43,7 @@
       "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "language": "Unknown",
       "stars_today": "58",
-      "total_stars": "21,226",
+      "total_stars": "21,294",
       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
     },
     {
@@ -51,7 +51,7 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "stars_today": "134",
-      "total_stars": "2,923",
+      "total_stars": "3,047",
       "url": "https://github.com/ravindu644/Droidspaces-OSS"
     },
     {
@@ -59,7 +59,7 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "stars_today": "102",
-      "total_stars": "31,137",
+      "total_stars": "31,301",
       "url": "https://github.com/Infisical/infisical"
     },
     {
@@ -67,7 +67,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "stars_today": "279",
-      "total_stars": "21,537",
+      "total_stars": "21,637",
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -75,7 +75,7 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "stars_today": "156",
-      "total_stars": "60,474",
+      "total_stars": "60,578",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
@@ -83,7 +83,7 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "stars_today": "212",
-      "total_stars": "124,800",
+      "total_stars": "125,054",
       "url": "https://github.com/TauricResearch/TradingAgents"
     }
   ]
