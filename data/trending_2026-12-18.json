@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-18T11:51:35.031322+00:00",
+    "fetched_at": "2026-12-18T17:13:48.519617+00:00",
     "since": "daily",
     "language": "all",
     "count": 13
@@ -11,15 +11,15 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_today": "1,242",
-      "total_stars": "351,450",
+      "total_stars": "351,796",
       "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_today": "812",
-      "total_stars": "3,299",
+      "stars_today": "768",
+      "total_stars": "3,656",
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
@@ -27,15 +27,15 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "stars_today": "1,117",
-      "total_stars": "11,785",
+      "total_stars": "11,884",
       "url": "https://github.com/openai/plugins"
     },
     {
       "name": "php/php-src",
       "description": "The PHP Interpreter",
       "language": "C",
-      "stars_today": "17",
-      "total_stars": "41,934",
+      "stars_today": "41",
+      "total_stars": "41,958",
       "url": "https://github.com/php/php-src"
     },
     {
@@ -43,7 +43,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "stars_today": "711",
-      "total_stars": "6,329",
+      "total_stars": "6,462",
       "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
@@ -51,7 +51,7 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "stars_today": "715",
-      "total_stars": "65,626",
+      "total_stars": "65,724",
       "url": "https://github.com/commaai/openpilot"
     },
     {
@@ -59,7 +59,7 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "stars_today": "1,179",
-      "total_stars": "73,065",
+      "total_stars": "73,273",
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
@@ -67,15 +67,15 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "stars_today": "715",
-      "total_stars": "340,121",
+      "total_stars": "340,275",
       "url": "https://github.com/obra/superpowers"
     },
     {
       "name": "unitycatalog/unitycatalog",
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
-      "stars_today": "137",
-      "total_stars": "3,793",
+      "stars_today": "112",
+      "total_stars": "3,861",
       "url": "https://github.com/unitycatalog/unitycatalog"
     },
     {
@@ -83,7 +83,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "stars_today": "16",
-      "total_stars": "10,239",
+      "total_stars": "10,392",
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
@@ -91,15 +91,15 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "stars_today": "320",
-      "total_stars": "40,976",
+      "total_stars": "41,031",
       "url": "https://github.com/aquasecurity/trivy"
     },
     {
       "name": "vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars_today": "136",
-      "total_stars": "3,468",
+      "stars_today": "30",
+      "total_stars": "3,485",
       "url": "https://github.com/vllm-project/vllm-ascend"
     },
     {
@@ -107,7 +107,7 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "stars_today": "37",
-      "total_stars": "3,644",
+      "total_stars": "3,739",
       "url": "https://github.com/NVIDIA/physicsnemo"
     }
   ]
