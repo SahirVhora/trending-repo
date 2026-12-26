@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-26T17:12:16.599915+00:00",
+    "fetched_at": "2026-12-26T21:15:59.710544+00:00",
     "since": "daily",
     "language": "all",
     "count": 15
@@ -11,7 +11,7 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "stars_today": "1,295",
-      "total_stars": "19,234",
+      "total_stars": "19,460",
       "url": "https://github.com/Thysrael/Horizon"
     },
     {
@@ -19,7 +19,7 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "stars_today": "519",
-      "total_stars": "7,866",
+      "total_stars": "7,963",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
@@ -27,7 +27,7 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "stars_today": "1,280",
-      "total_stars": "172,658",
+      "total_stars": "172,870",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
@@ -35,7 +35,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "stars_today": "247",
-      "total_stars": "15,123",
+      "total_stars": "15,212",
       "url": "https://github.com/google/or-tools"
     },
     {
@@ -43,7 +43,7 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "stars_today": "1,377",
-      "total_stars": "12,488",
+      "total_stars": "12,733",
       "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
@@ -51,7 +51,7 @@
       "description": "",
       "language": "TypeScript",
       "stars_today": "251",
-      "total_stars": "10,929",
+      "total_stars": "10,976",
       "url": "https://github.com/anthropics/claude-code-action"
     },
     {
@@ -59,7 +59,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "stars_today": "910",
-      "total_stars": "26,578",
+      "total_stars": "26,705",
       "url": "https://github.com/thesysdev/openui"
     },
     {
@@ -67,7 +67,7 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "stars_today": "437",
-      "total_stars": "61,723",
+      "total_stars": "61,836",
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
@@ -75,7 +75,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "stars_today": "736",
-      "total_stars": "10,648",
+      "total_stars": "10,719",
       "url": "https://github.com/google-gemini/demolab"
     },
     {
@@ -83,7 +83,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "stars_today": "698",
-      "total_stars": "6,313",
+      "total_stars": "6,415",
       "url": "https://github.com/future-agi/future-agi"
     },
     {
@@ -91,7 +91,7 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "stars_today": "214",
-      "total_stars": "7,075",
+      "total_stars": "7,193",
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
@@ -99,15 +99,15 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "stars_today": "230",
-      "total_stars": "37,724",
+      "total_stars": "37,791",
       "url": "https://github.com/meta/astryx"
     },
     {
       "name": "RxinnotRstar/Rxinns-video-museum",
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
-      "stars_today": "1,526",
-      "total_stars": "6,246",
+      "stars_today": "851",
+      "total_stars": "6,286",
       "url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
     },
     {
@@ -115,7 +115,7 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "stars_today": "51",
-      "total_stars": "86,048",
+      "total_stars": "86,208",
       "url": "https://github.com/opendatalab/MinerU"
     },
     {
@@ -123,7 +123,7 @@
       "description": "Web UI for the pi coding agent",
       "language": "TypeScript",
       "stars_today": "126",
-      "total_stars": "9,262",
+      "total_stars": "9,287",
       "url": "https://github.com/agegr/pi-web"
     }
   ]
