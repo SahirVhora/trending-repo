@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-29T05:30:55.990961+00:00",
+    "since": "daily",
+    "language": "all",
+    "count": 11
+  },
+  "repositories": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_today": "1,492",
+      "total_stars": "11,315",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_today": "1,853",
+      "total_stars": "22,920",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars_today": "841",
+      "total_stars": "4,111",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": "1,546",
+      "total_stars": "28,663",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars_today": "680",
+      "total_stars": "8,801",
+      "url": "https://github.com/NVIDIA/warp"
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars_today": "920",
+      "total_stars": "2,776",
+      "url": "https://github.com/lusor-ai/lusor"
+    },
+    {
+      "name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars_today": "605",
+      "total_stars": "16,664",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium - isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars_today": "532",
+      "total_stars": "1,826",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu - one CLI, zero API fees.",
+      "language": "Python",
+      "stars_today": "2,232",
+      "total_stars": "129,012",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars_today": "1,071",
+      "total_stars": "88,566",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_today": "910",
+      "total_stars": "9,088",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    }
+  ]
+}
