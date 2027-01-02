@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2027-01-02T01:47:19.534453+00:00",
+    "fetched_at": "2027-01-02T09:48:55.498613+00:00",
     "since": "daily",
     "language": "all",
     "count": 15
@@ -8,10 +8,10 @@
   "repositories": [
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
       "stars_today": "1,564",
-      "total_stars": "9,654",
+      "total_stars": "10,194",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     },
     {
@@ -19,7 +19,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "stars_today": "1,051",
-      "total_stars": "364,897",
+      "total_stars": "365,407",
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -27,7 +27,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "stars_today": "909",
-      "total_stars": "228,389",
+      "total_stars": "228,740",
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -35,7 +35,7 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window - Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "stars_today": "124",
-      "total_stars": "6,938",
+      "total_stars": "7,168",
       "url": "https://github.com/t8y2/motty"
     },
     {
@@ -43,7 +43,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "stars_today": "45",
-      "total_stars": "42,493",
+      "total_stars": "42,614",
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
@@ -51,7 +51,7 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "stars_today": "362",
-      "total_stars": "28,390",
+      "total_stars": "28,465",
       "url": "https://github.com/OpenBMB/MiniCPM-o"
     },
     {
@@ -59,7 +59,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "stars_today": "444",
-      "total_stars": "56,492",
+      "total_stars": "56,611",
       "url": "https://github.com/KeygraphHQ/shannon"
     },
     {
@@ -67,7 +67,7 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "stars_today": "684",
-      "total_stars": "43,797",
+      "total_stars": "44,024",
       "url": "https://github.com/soxoj/maigret"
     },
     {
@@ -75,7 +75,7 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "stars_today": "144",
-      "total_stars": "12,658",
+      "total_stars": "12,779",
       "url": "https://github.com/google/osv-scanner"
     },
     {
@@ -83,7 +83,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "stars_today": "161",
-      "total_stars": "73,638",
+      "total_stars": "73,748",
       "url": "https://github.com/LadybirdBrowser/ladybird"
     },
     {
@@ -91,7 +91,7 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "stars_today": "200",
-      "total_stars": "86,622",
+      "total_stars": "86,744",
       "url": "https://github.com/unslothai/unsloth"
     },
     {
@@ -99,7 +99,7 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "stars_today": "195",
-      "total_stars": "14,780",
+      "total_stars": "14,937",
       "url": "https://github.com/huggingface/speech-to-speech"
     },
     {
@@ -107,7 +107,7 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "stars_today": "309",
-      "total_stars": "9,151",
+      "total_stars": "9,254",
       "url": "https://github.com/hatchet-dev/hatchet"
     },
     {
@@ -115,7 +115,7 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "stars_today": "177",
-      "total_stars": "5,912",
+      "total_stars": "6,122",
       "url": "https://github.com/NVIDIA/SkillEvaluator"
     },
     {
@@ -123,7 +123,7 @@
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "language": "JavaScript",
       "stars_today": "397",
-      "total_stars": "56,737",
+      "total_stars": "57,028",
       "url": "https://github.com/DavidHDev/react-bits"
     }
   ]
